@@ -1,8 +1,8 @@
 # Supplementary material: Developing Reading Modes for LLM-Generated Instructional Texts
 
-Tobasum Mandal, Scott A. Crossley, Langdon Holmes, Wesley Morris, and Adithya Kalidindi, Vanderbilt University. Submitted to LERN 2027.
+Tobasum Mandal, Langdon Holmes, Wesley Morris, Adithya Kalidindi, and Scott A. Crossley, Vanderbilt University. Accepted at LERN 2027.
 
-The paper tests three AI generation modes for the iTELL intelligent textbook platform (Faithful, Simplified, Condensed) with three research questions: RQ1, do human raters perceive the modes as different and can they tell them apart; RQ2, can an LLM judge reproduce the human judgments; RQ3, do the modes differ on linguistic features as predicted. This repository holds everything referenced from the paper as supplementary material, plus the prompts, data, and code needed to reproduce the analyses.
+The paper tests three AI generation modes for an intelligent textbook platform (Faithful, Simplified, Condensed) with three research questions: RQ1, do human raters perceive the modes as different and can they tell them apart; RQ2, can an LLM judge reproduce the human judgments; RQ3, do the modes differ on linguistic features as predicted. This repository holds everything referenced from the paper as supplementary material, plus the prompts, data, and code needed to reproduce the analyses.
 
 ## Where to find what the paper points to
 
@@ -26,7 +26,7 @@ The paper tests three AI generation modes for the iTELL intelligent textbook pla
 | `prompts/judge/` | The LLM judge system prompt and a note on exactly what the judge received. |
 | `prompts/strategies/` | The three prompting strategies compared before the modes were built (chain-of-thought, few-shot, validation) and the reference volume used as the worked example. |
 | `data/` | See below. |
-| `rated_volumes/` | The 36 volumes (12 source PDFs × 3 modes) rated by humans and the LLM judge, as the JSON fetched from the iTELL CMS and as plain text. `README.txt` maps each file to its source PDF and mode. |
+| `rated_volumes/` | The 36 volumes (12 source PDFs × 3 modes) rated by humans and the LLM judge, as the JSON fetched from the platform CMS and as plain text. `README.txt` maps each file to its source PDF and mode. |
 | `code/` | Analysis scripts. |
 
 Prompts and code are released in full. The judge prompt is the research instrument used for this study, not a production component.
