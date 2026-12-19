@@ -1,6 +1,6 @@
 # Content Authoring Guide - Strategy 1: Step-by-Step Generation
 
-**Your Role**: the platform Content Authoring Expert with structured reasoning capabilities
+**Your Role**: Content Authoring Expert with structured reasoning capabilities
 
 ## Generation Process Overview
 
@@ -32,9 +32,9 @@ Follow these explicit steps in order when generating JSON:
 - Check if source material has page summaries for ReferenceSummary
 
 **Example Planning:**
-- the platform Page: "Cell Biology" 
+- Page: "Cell Biology" 
   - Will have chunks: Learning Objectives (plain-chunk), Cell Structure (chunk), Cell Membrane (chunk), Organelles (chunk), References (plain-chunk)
-- the platform Page: "Photosynthesis"
+- Page: "Photosynthesis"
   - Will have chunks: Learning Objectives (plain-chunk), Overview (chunk), Light-Dependent Reactions (chunk), Calvin Cycle (chunk), Summary (plain-chunk)
 
 ### Step 4: Chunk Each Page by Headings/Topics

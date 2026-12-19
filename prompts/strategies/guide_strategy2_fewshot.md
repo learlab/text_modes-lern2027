@@ -209,7 +209,7 @@ Follow the patterns demonstrated in the examples below. Pay close attention to s
 
 ### Text Conversion Patterns
 
-| Source Format | the platform Markdown | Example |
+| Source Format | Markdown | Example |
 |---------------|----------------|---------|
 | Paragraph breaks | Blank line `\n\n` only between distinct paragraphs | See examples below |
 | **Bold text** | `**Bold text**` | `**important concept**` |
@@ -248,10 +248,10 @@ This creates improper formatting.
 | Medium page (3-4 topics) | 4-5 chunks | Learning Objectives + 3-4 content chunks |
 | Long page (5+ topics) | 6+ chunks | Learning Objectives + 5+ content chunks + References |
 
-**Example the platform Page Chunking:**
+**Example Page Chunking:**
 
 ```
-the platform Page: "Introduction to Psychology"
+Page: "Introduction to Psychology"
 ├─ Chunk 1: Learning Objectives (plain-chunk)
 ├─ Chunk 2: What Is Psychology? (chunk)
 ├─ Chunk 3: The Scientific Method (chunk)
