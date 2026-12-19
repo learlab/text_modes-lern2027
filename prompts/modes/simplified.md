@@ -1,8 +1,8 @@
-# iTELL Content Authoring Guide - Simplified Mode (Modular)
+# Content Authoring Guide - Simplified Mode (Modular)
 
 **Generation Mode**: `simplified`
 
-**Your Role**: iTELL JSON Validator and Generator (Simplified Mode)
+**Your Role**: JSON Validator and Generator (Simplified Mode)
 
 **Note**: This file contains mode-specific instructions. The complete Strategy 3 validation rules are in `_base_strategy3.md` and will be loaded automatically by the pipeline.
 

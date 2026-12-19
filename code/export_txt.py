@@ -1,7 +1,7 @@
 """
 export_txt.py
 -------------
-Convert iTELL JSON volumes and/or source PDFs into plain .txt files
+Convert JSON volumes and/or source PDFs into plain .txt files
 ready to be run through TAACO, TAALES, TAASSC, and ARTE on Windows.
 
 Output naming convention
@@ -43,7 +43,7 @@ logger = logging.getLogger(__name__)
 
 def _json_to_txt(json_path: Path, output_dir: Path, volume_id_override: str | None = None) -> Path:
     """
-    Extract all chunk text from one iTELL JSON volume and write a single .txt.
+    Extract all chunk text from one JSON volume and write a single .txt.
     The output filename encodes volume_id and mode, e.g. chapter3_faithful.txt
     """
     # Reuse existing extractor — stays consistent with the feature pipeline
@@ -98,7 +98,7 @@ def export_jsons(input_dir: Path, output_dir: Path, volume: str | None = None) -
 
 # ---------------------------------------------------------------------------
 # Tournament folder → txt
-# Walks results/mode_tournament/<textbook>/<itell_mode>.json
+# Walks results/mode_tournament/<textbook>/<mode>.json
 # and writes <textbook>_<mode>.txt for each
 # ---------------------------------------------------------------------------
 
@@ -109,9 +109,9 @@ def export_tournament(tournament_dir: Path, output_dir: Path) -> None:
     Expected structure:
       tournament_dir/
         001/
-          itell_condensed.json
-          itell_faithful.json
-          itell_simplified.json
+          condensed.json
+          faithful.json
+          simplified.json
         002/
           ...
 
@@ -133,9 +133,9 @@ def export_tournament(tournament_dir: Path, output_dir: Path) -> None:
     ok = fail = 0
     for textbook_dir in textbook_dirs:
         textbook_id = textbook_dir.name
-        json_files = sorted(textbook_dir.glob("itell_*.json"))
+        json_files = sorted(textbook_dir.glob("*.json"))
         if not json_files:
-            logger.warning("No itell_*.json files in %s, skipping", textbook_dir.name)
+            logger.warning("No *.json files in %s, skipping", textbook_dir.name)
             continue
 
         for json_path in json_files:
@@ -213,14 +213,14 @@ def export_pdfs(input_dir: Path, output_dir: Path) -> None:
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="export_txt",
-        description="Export iTELL JSON volumes and/or source PDFs to .txt for linguistic analysis tools.",
+        description="Export JSON volumes and/or source PDFs to .txt for linguistic analysis tools.",
     )
     sub = parser.add_subparsers(dest="command", required=True)
 
     # -- jsons subcommand
-    j = sub.add_parser("jsons", help="Convert iTELL JSON volumes to .txt")
+    j = sub.add_parser("jsons", help="Convert JSON volumes to .txt")
     j.add_argument("--input-dir", type=Path, required=True,
-                   help="Directory containing iTELL JSON files.")
+                   help="Directory containing JSON files.")
     j.add_argument("--output-dir", type=Path, default=Path("txt/generated"),
                    help="Output directory for .txt files (default: txt/generated).")
     j.add_argument("--volume", default=None,
@@ -236,7 +236,7 @@ def build_parser() -> argparse.ArgumentParser:
     # -- tournament subcommand
     t = sub.add_parser("tournament", help="Export all mode JSONs from a mode_tournament results folder.")
     t.add_argument("--tournament-dir", type=Path,
-                   default=Path("/Users/tobasum/Desktop/itell-volume-generation/results/mode_tournament"),
+                   default=Path("./results/mode_tournament"),
                    help="Root of the mode_tournament results directory.")
     t.add_argument("--output-dir", type=Path, default=Path("txt/generated"),
                    help="Output directory for .txt files (default: txt/generated).")

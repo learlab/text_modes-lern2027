@@ -1,5 +1,5 @@
-36 iTELL volumes rated in the mode evaluation study (12 PDFs x 3 modes),
-fetched from the iTELL CMS on 2026-10-01.
+36 volumes rated in the mode evaluation study (12 PDFs x 3 modes),
+fetched from the CMS on 2026-10-01.
 
 Filename: app<platform volume id>_cms<cms id>_<slug>.json
 Structure: Title, Description, VolumeSummary, Pages[] -> Content[] chunks,
@@ -23,5 +23,5 @@ pdf  faithful                 simplified               condensed
 096  app112                   app113                   app114
 097  app99                    app102                   app107
 
-Human raters saw these volumes rendered on app.itell.ai and did NOT see the
+Human raters saw these volumes rendered on the platform web app and did NOT see the
 source PDF. For a comparable judge, give the model only the volume.

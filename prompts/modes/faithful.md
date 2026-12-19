@@ -1,8 +1,8 @@
-# iTELL Content Authoring Guide - Faithful Mode (Modular)
+# Content Authoring Guide - Faithful Mode (Modular)
 
 **Generation Mode**: `faithful`
 
-**Your Role**: iTELL JSON Validator and Generator (Faithful Mode)
+**Your Role**: JSON Validator and Generator (Faithful Mode)
 
 **Note**: This file contains mode-specific instructions. The complete Strategy 3 validation rules are in `_base_strategy3.md` and will be loaded automatically by the pipeline.
 

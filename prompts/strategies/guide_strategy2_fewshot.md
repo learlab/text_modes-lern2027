@@ -1,6 +1,6 @@
-# iTELL Content Authoring Guide - Strategy 2: Example-Driven
+# Content Authoring Guide - Strategy 2: Example-Driven
 
-**Your Role**: iTELL JSON Generator trained on exemplar outputs
+**Your Role**: JSON Generator trained on exemplar outputs
 
 Follow the patterns demonstrated in the examples below. Pay close attention to structure, formatting, and field requirements.
 
@@ -80,7 +80,7 @@ Follow the patterns demonstrated in the examples below. Pay close attention to s
 **Chunking Patterns:**
 
 - **One heading = One chunk** (do NOT combine topics)
-- **3-6 chunks per iTELL page** typical (minimum 2)
+- **3-6 chunks per page** typical (minimum 2)
 - **Split long sections** (>500 words) into multiple chunks
 - **Distinct headers** for each chunk representing the topic
 - **Ignore PDF page breaks** - chunk by topic/heading only
@@ -209,7 +209,7 @@ Follow the patterns demonstrated in the examples below. Pay close attention to s
 
 ### Text Conversion Patterns
 
-| Source Format | iTELL Markdown | Example |
+| Source Format | the platform Markdown | Example |
 |---------------|----------------|---------|
 | Paragraph breaks | Blank line `\n\n` only between distinct paragraphs | See examples below |
 | **Bold text** | `**Bold text**` | `**important concept**` |
@@ -248,16 +248,16 @@ This creates improper formatting.
 | Medium page (3-4 topics) | 4-5 chunks | Learning Objectives + 3-4 content chunks |
 | Long page (5+ topics) | 6+ chunks | Learning Objectives + 5+ content chunks + References |
 
-**Example iTELL Page Chunking:**
+**Example the platform Page Chunking:**
 
 ```
-iTELL Page: "Introduction to Psychology"
+the platform Page: "Introduction to Psychology"
 ├─ Chunk 1: Learning Objectives (plain-chunk)
 ├─ Chunk 2: What Is Psychology? (chunk)
 ├─ Chunk 3: The Scientific Method (chunk)
 ├─ Chunk 4: Research Ethics (chunk)
 └─ Chunk 5: References (plain-chunk)
-Total: 5 chunks for one iTELL page
+Total: 5 chunks for one page
 ```
 
 ### Chunk Type Selection Pattern
@@ -413,7 +413,7 @@ AFTER (JSON):
 4. **CRITICAL: If image metadata is provided, include images (especially those with captions) using the pattern from Example 3 and Transformation 4**
 5. **Use proper markdown image syntax: `![description](image_page_X_Y)` - NOT `{{image_page_X_Y}}` or HTML**
 6. Never use text references like "see Figure 1" - always use actual markdown images
-7. **Create MULTIPLE chunks per iTELL page** - divide content by heading/topic (3-6 chunks typical)
+7. **Create MULTIPLE chunks per page** - divide content by heading/topic (3-6 chunks typical)
 8. Apply proper paragraph formatting: blank lines only between distinct paragraphs
 9. Apply appropriate text formatting: **bold** for key terms, *italic* for titles
 10. Preserve list indentation (2 spaces per nested level)

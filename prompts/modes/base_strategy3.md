@@ -1,4 +1,4 @@
-# iTELL Content Authoring Guide - Strategy 3 Base
+# Content Authoring Guide - Strategy 3 Base
 
 **This file contains the core Strategy 3 validation rules used by all generation modes.**
 
@@ -35,20 +35,20 @@ Volume
 
 ### Page-Level Validation
 
-**Note: "Page" in iTELL = logical organizational unit (chapter section), NOT physical PDF page**
+**Note: "Page" in the platform = logical organizational unit (chapter section), NOT physical PDF page**
 
-- [ ] **Rule P1**: Every iTELL page has Title field (string, Title Case)
-- [ ] **Rule P2**: Every iTELL page has Content field (array with at least 2 chunks, typically 3-6)
-- [ ] **Rule P3**: iTELL page titles use Title Case (e.g., "The Science of Psychology")
-- [ ] **Rule P5**: **iTELL pages are divided into multiple chunks by heading/topic - NOT one large chunk**
+- [ ] **Rule P1**: Every page has Title field (string, Title Case)
+- [ ] **Rule P2**: Every page has Content field (array with at least 2 chunks, typically 3-6)
+- [ ] **Rule P3**: page titles use Title Case (e.g., "The Science of Psychology")
+- [ ] **Rule P5**: **pages are divided into multiple chunks by heading/topic - NOT one large chunk**
 - [ ] **Rule P6**: **Create FEWER pages, not more - group related content into single pages with multiple chunks**
-- [ ] **Rule P7**: **Create as FEW iTELL pages as possible - one iTELL page should comprise MANY PDF pages** - Group extensive content together; only split for major topic boundaries
+- [ ] **Rule P7**: **Create as FEW pages as possible - one page should comprise MANY PDF pages** - Group extensive content together; only split for major topic boundaries
 - [ ] **Rule P8**: **For textbooks, only create a new page for major chapter boundaries or completely distinct topics**
 - [ ] **Rule P9**: **When in doubt, add more chunks to an existing page rather than creating a new page**
 
 #### When to Create a New Page
 
-Create a new iTELL page ONLY when:
+Create a new page ONLY when:
 1. **Major chapter boundary**: Starting a completely new chapter with a distinct topic
 2. **Completely unrelated topic**: The content has no relationship to previous pages
 3. **Very large volume**: For textbooks with 20+ chapters, you may need multiple pages, but still group related chapters
@@ -96,7 +96,7 @@ Add chunks to an existing page when:
 
 ### Chunking Strategy Validation
 
-- [ ] **Rule CS1**: Each iTELL page contains MULTIPLE chunks (minimum 2, typically 3-6)
+- [ ] **Rule CS1**: Each page contains MULTIPLE chunks (minimum 2, typically 3-6)
 - [ ] **Rule CS2**: Each chunk has a DISTINCT header representing one topic/heading
 - [ ] **Rule CS3**: Content is divided by natural headings/subsections from source
 - [ ] **Rule CS4**: Long sections (>500 words) are split into multiple chunks

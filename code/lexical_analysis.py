@@ -12,7 +12,7 @@ Model  : index ~ mode + (1 | source document), ML fit; LRT vs intercept-only,
          Holm-corrected across indices.  Pairwise contrasts from the model,
          Holm-corrected within index.  Effect size = Cohen's d on document-level
          paired differences (100 pairs).
-Features follow Crossley's April 2026 R selection (itell_salat_modes_analysis.Rmd)
+Features follow Crossley's April 2026 R selection (salat_modes_analysis.Rmd)
 plus computed length/readability indices.
 """
 import re, zipfile, warnings

@@ -52,4 +52,4 @@ Install with `pip install -r code/requirements.txt`.
 
 ## Not included
 
-The judge runner lives in `learlab/itell-evals` (branch `eval/reader-study-reliability`). The human-rating mixed-model script (RQ1) will be added.
+The judge runner lives in the lab’s evaluation repository (branch `eval/reader-study-reliability`). The human-rating mixed-model script (RQ1) will be added.

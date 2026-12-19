@@ -1,8 +1,8 @@
-# iTELL Content Authoring Guide - Condensed Mode (Modular)
+# Content Authoring Guide - Condensed Mode (Modular)
 
 **Generation Mode**: `condensed`
 
-**Your Role**: iTELL JSON Validator and Generator (Condensed Mode)
+**Your Role**: JSON Validator and Generator (Condensed Mode)
 
 **Note**: This file contains mode-specific instructions. The complete Strategy 3 validation rules are in `_base_strategy3.md` and will be loaded automatically by the pipeline.
 
